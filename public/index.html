@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BudgetFlow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <h1>BudgetFlow</h1>
+        
+        <div id="form-section">
+            <h2>Add Transaction</h2>
+            <input type="text" id="desc" placeholder="Description">
+            <input type="number" id="amt" placeholder="Amount">
+            <select id="type">
+                <option value="income">Income</option>
+                <option value="expense">Expense</option>
+            </select>
+            <button onclick="addTransaction()">Add</button>
+        </div>
+
+        <div id="list-section">
+            <h2>Transactions</h2>
+            <ul id="transaction-list">
+                <!-- Items will go here -->
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
